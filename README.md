@@ -1,2 +1,3 @@
 # gauchoplace
-Demo of Restaurante do Gaúcho 
+Uma demonstração de como ficaria um site minimalista para o restaurante "Fogo Gaúcho".
+
